@@ -1,0 +1,6 @@
+# CampusERP / Student Management System
+# Uses only Python standard library + Tkinter.
+# No third-party packages required for the app itself.
+#
+# Tkinter is included with most Python installs.
+# On Linux you may need: sudo apt install python3-tk
